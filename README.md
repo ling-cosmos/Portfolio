@@ -19,7 +19,7 @@ Open `http://127.0.0.1:4176/`.
 - Tools matrix covering HTML, CSS, Java, Bootstrap, Git, JavaScript, PHP, Python, MySQL, and GitHub
 - Project cards distinguish original live apps, original interface views, team prototypes, and separate sample demos
 - CABUS opens its full hosted app, with a separate account-free sample demo
-- Student Enrollment opens its original hosted PHP app with isolated sample registration, enrollment, and reports
+- Student Enrollment opens the current React, Next.js, and Supabase SEIS application on Vercel, with authorized account access, role-based administration, reports, and a read-only assistant
 - ScamSignal opens its original hosted Next.js app with English, Filipino, and Bisaya rule-based checks; AI analysis is disabled
 - Alaga opens its original hosted Expo web app with isolated sample sessions and persistent dose records; actual Android screenshots and team source remain available
 - Boja identifies its original Figma prototype and access requirement, with a separate sample concept and no private vault exports
