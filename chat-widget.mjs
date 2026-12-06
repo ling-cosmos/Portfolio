@@ -1,4 +1,4 @@
-import {EMAIL,createChatState,welcome,respond,buildBrief,draftLinks} from './chat-model.mjs?v=4';
+import {EMAIL,createChatState,welcome,respond,buildBrief,draftLinks} from './chat-model.mjs?v=5';
 
 const launcher=document.querySelector('#chat-launcher');
 const panel=document.querySelector('#portfolio-chat');

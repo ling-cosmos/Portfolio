@@ -1,6 +1,6 @@
 # Interactive project demos
 
-These older separate sample simulations remain available at their existing URLs. The portfolio's primary CABUS, Student Enrollment, ScamSignal, and Alaga cards now open their original hosted applications. Boja identifies its original Figma prototype and its access requirement. These legacy simulations stay in memory; the original hosted SEIS and Alaga apps instead persist isolated visitor sessions.
+These older separate sample simulations remain available at their existing URLs. The portfolio's primary CABUS, Student Enrollment, and Alaga cards open their original hosted applications. ScamSignal opens the painterly interactive demo on GitHub Pages. Boja identifies its original Figma prototype and its access requirement. These legacy simulations stay in memory; the original hosted SEIS and Alaga apps instead persist isolated visitor sessions.
 
 - `cabus/index.html`: adapted from `ling-cosmos/cabus/preview/`. Add a task, mark it complete, create a goal and toggle a milestone, log a workout, add an expense, and inspect the budget. The original full hosted app remains linked separately. Paths are relative for GitHub Pages; persistent browser storage is disabled in this portfolio copy.
 - `seis.html`: browser simulation of registration and enrollment. Add a student, enroll in a course, inspect Reports, withdraw and reenroll. Full courses and duplicate enrollments are rejected. The original project remains PHP/MySQL.

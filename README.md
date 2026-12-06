@@ -20,7 +20,7 @@ Open `http://127.0.0.1:4176/`.
 - Project cards distinguish original live apps, original interface views, team prototypes, and separate sample demos
 - CABUS opens its full hosted app, with a separate account-free sample demo
 - Student Enrollment opens the current React, Next.js, and Supabase SEIS application on Vercel, with authorized account access, role-based administration, reports, and a read-only assistant
-- ScamSignal opens its original hosted Next.js app with English, Filipino, and Bisaya rule-based checks; AI analysis is disabled
+- ScamSignal opens the painterly browser demo with local message checks and twelve illustrated tricks. Its project profile links to the original Next.js app.
 - Alaga opens its original hosted Expo web app with isolated sample sessions and persistent dose records; actual Android screenshots and team source remain available
 - Boja identifies its original Figma prototype and access requirement, with a separate sample concept and no private vault exports
 - Databases certification section with an accessible preview and original certificate PDF
